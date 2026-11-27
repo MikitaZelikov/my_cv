@@ -250,6 +250,16 @@ article + article {
         padding-left: 1.5rem;
         line-height: 1.2rem;
         text-align: start;
+
+        &--text {
+            padding-left: 0;
+        }
+    }
+
+    &__heading {
+        display: block;
+        margin-bottom: 0.3rem;
+        font-weight: 700;
     }
 }
 
@@ -295,6 +305,10 @@ article + article {
 
 .webpack {
     background-image: url(../assets/icons/icon-webpack.svg);
+}
+
+.certificates .title {
+    background-image: url(../assets/icons/experience.svg);
 }
 
 .hobbies .title {
