@@ -41,6 +41,7 @@ module.exports = ({ production } = {}) => ({
             loader: 'sass-loader',
             options: {
               sourceMap: true,
+              api: 'modern',
             },
           },
         ],
