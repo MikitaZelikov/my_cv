@@ -120,8 +120,10 @@ article + article {
     }
     
     &__list {
-        width: 65%;
-    
+        width: fit-content;
+        max-width: 80%;
+        text-align: start;
+
         li:last-child {
             line-height: initial;
         }
